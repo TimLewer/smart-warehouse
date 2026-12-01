@@ -1,0 +1,8 @@
+.git
+.orca
+**/__pycache__
+.venv
+tests
+scripts
+monitoring
+.env

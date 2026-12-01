@@ -1,0 +1,8 @@
+{
+  "event_id": "example-receipt",
+  "event_type": "PRODUCT_RECEIVED",
+  "timestamp": "2026-04-01T12:00:00Z",
+  "product_id": "SKU-EXAMPLE",
+  "zone_id": "ZONE-A",
+  "quantity": 100
+}
